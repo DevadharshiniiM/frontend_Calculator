@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color :lavenderblush;
+        }
+        
+          div{
+             padding: 15px;
+             font-size: 15px;
+             margin: 10px;
+            }
+
+            
+
+           .calculate{
+                padding: 10px 20px;
+                margin: 10px;
+                background-image: linear-gradient(120deg,#fccb90 0%,#d57eeb 100%);
+                border: none;
+            }
+
+            form{
+                
+    
+                border-radius: 10px;
+                padding: 30px;
+                width: 60%;
+                margin:  0 auto;
+                background-color: beige;
+                border: 2px solid black;
+                border-radius: 15px;
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+             }
+             input[type="text"]{
+                width: 100%;
+                padding: 10px;
+                margin: 5px 0;
+                border: 1px solid #ccc;
+                border-radius: 5px;
+                box-shadow: 0 2px 5px rgba(65, 126, 175, 0.1);
+             }
+    </style>  
+</head>
+<body>
+    <form>
+        <center>
+     <h1> CALCULATOR</h1>
+     </center>
+     <div>
+        <label><b>First number :</b> </label>
+        <input type = "text" id = "first" name = "first">
+     </div>
+
+     <div>
+        <label><b>Second number : </b></label>
+        <input type = "text" id = "second" name = "second">
+     </div>
+     <div>
+        <label><b>Symbol : </b></label>
+        <input type = "text" id = "sym" name = "sym">
+     </div>
+
+        
+       <center>
+        <button type = "button" onclick = "calculate()" class ="calculate"><b>Calculate</b></button>
+        </center>
+        <script>
+            console.log(document.getElementById("first"));
+             console.log(document.getElementById("second"));
+              console.log(document.getElementById("sym"));
+              function calculate(){
+                let first = Number(document.getElementById("first").value);
+                let second = Number(document.getElementById("second").value);
+                let sym = document.getElementById("sym").value;
+                
+                console.log(first);
+                console.log(second);
+                console.log(sym);
+                
+
+                
+                if(sym =="+"){
+                   console.log(first+second);
+                }
+                else if(sym == "-"){
+                    console.log(first - second);
+                }
+                else if(sym =="*"){
+                    console.log (first * second);
+                }
+                else if(sym =="/"){
+                    console.log(first / second);
+                }
+                else {
+                    console.log("Invalid operation");
+                }
+            }
+           
+            
+            </script>
+            </form>
+</body>
+</html>
